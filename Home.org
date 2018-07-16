@@ -2,6 +2,6 @@
 
 ** can say about, index
 
-- install
-- arch? what the!
-- hack, debug, trouble shooting
+1. install
+1. arch? what the!
+1. hack, debug, trouble shooting
