@@ -3,5 +3,8 @@
 - and can work with git then emacs
 - korean? 한글이라
 
+* can say about, index
 
-
+- install
+- arch? what the!
+- hack, debug, trouble shooting
