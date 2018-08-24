@@ -1,7 +1,86 @@
-* Welcome to the t-openstack wiki!
+* openstack's atom
 
-** can say about, index
+- linux, ls
+- eth0, p1p1, nic1
+- route, ip r, ip route add
+- iptables -nL
+- bond0, bonding, type 1 or 4, cat /proc/net/bonding/bond0
+- vlan, cat /proc/net/vlan/config
+- br0, linux bridge
+- ovs, open vswitch
+- ipmi, ipmitools
+- dhcp, dnsmasq
+- tftp
+- pxe boot
+- cloud-init
+- haproxy
+- virsh list --all
+- virt-manager
+- libvirt
+- kvm
+- container, k8s, openshift, icp(ibm cloud private)
+- namespace, ns
+- yaml
+- jq
+- vim
+- ssh, ssh-copy-id, ~/.ssh/id_rsa, ssh-keygen -R
+- tmux or screen
+- node.js
+- httpd, apache
+- yum, createrepo
+- virtualbox
+- puppet with agent or without
+- ansible without agent
+- bash script, if
+- rabbit
+- ntp, ntpq -p
+- mysql, select, update, delete
+- centos, ubuntu
+- NAT
+- journalctl 
+- systemd, systemctl status x
+- lvm
+- mime
+- api
+- python
+- pacemaker, HA
+- glub, GRUB_CMDLINE_LINUX with biosdevname=0 net.ifnames=0
+- grub2-mkconfig -o /boot/grub2/grub.cfg
+- efi
+- vxlan, evpn, bgp
+- contrail
+- SDN controller
+- raid0, 1, 5
 
-1. install
-1. arch? what the!
-1. hack, debug, trouble shooting
+* openstack's list
+
+- keystone
+- horizon
+- nova
+- neutron
+- glance
+- cinder
+- swift
+- ironic
+- heat
+- ceph
+- gluster
+
+* list's list
+
+- service
+
+* service on network
+
+- ipmi
+- management network, ssh
+- internal api network
+- storage network
+- tenant network
+- provider network
+
+* tip
+
+- cd with docs(pdf), acrobat reader, putty, xming, picpick, jre, chrome, firefox
+- cd with rpms such as dev repo
+
