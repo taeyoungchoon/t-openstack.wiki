@@ -2,44 +2,53 @@
 
 - linux, ls
 - eth0, p1p1, nic1
+- ifcfg-x
+- route-x
 - route, ip r, ip route add
-- iptables -nL
+- ping, traceroute, arp
+- vendor switch, show arp
+- iptables -nL, firewalld ever ipchains
 - bond0, bonding, type 1 or 4, cat /proc/net/bonding/bond0
 - vlan, cat /proc/net/vlan/config
-- br0, linux bridge
-- ovs, open vswitch
-- ipmi, ipmitools
+- ip link
+- br0, linux bridge, bridge, brctl
+- ovs, open vswitch, ovs-vsctl
+- ipmi, ipmitools, dell idrac, hp ilo
 - dhcp, dnsmasq
 - tftp
-- pxe boot
+- pxe boot using nic
+- kickstart, fai, d-i(debian installer)
 - cloud-init
-- haproxy
+- meta service with userdata at 
+- haproxy, ipvs, ipvsadm
 - virsh list --all
 - virt-manager
 - libvirt
 - kvm
 - container, k8s, openshift, icp(ibm cloud private)
 - namespace, ns
+- chroot
 - yaml
 - jq
-- vim
+- vim, vi, sed, awk, paste, split, regexp
 - ssh, ssh-copy-id, ~/.ssh/id_rsa, ssh-keygen -R
 - tmux or screen
 - node.js
+- python simple web server
 - httpd, apache
 - yum, createrepo
-- virtualbox
-- puppet with agent or without
-- ansible without agent
+- virtualbox, vagrant, kvm, xen
+- puppet with agent or without, manifest
+- ansible without agent, playbook
 - bash script, if
-- rabbit
-- ntp, ntpq -p
-- mysql, select, update, delete
-- centos, ubuntu
-- NAT
-- journalctl 
+- rabbit, AMQP
+- ntp, ntpq -p, chronyd
+- mysql, select, update, delete, replication
+- centos, ubuntu. debian
+- NAT, public ip, floating ip, elastic ip
+- journalctl mini howto
 - systemd, systemctl status x
-- lvm
+- lvm, lvs, pvs, vgs
 - mime
 - api
 - python
@@ -59,16 +68,17 @@
 - nova
 - neutron
 - glance
-- cinder
+- cinder, backend
 - swift
-- ironic
-- heat
-- ceph
+- ironic with baremetal/whitebox
+- heat the template
+- ceph, backend
 - gluster
 
 * list's list
 
 - service
+- director, tripleO
 
 * service on network
 
